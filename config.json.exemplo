@@ -1,0 +1,5 @@
+{
+  "url": "http://ENDERECO-DO-SERVIDOR:PORTA",
+  "token": "a-mesma-senha-do-API_TOKEN",
+  "intervaloMinutos": 5
+}
